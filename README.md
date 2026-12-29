@@ -35,6 +35,7 @@ Full Stack Web Developer specializing in Python, Django, and React. I create sca
 ### Databases
 <a href="https://mariadb.org/"><img align="left" src="https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white" height="30"/></a>
 <a href="https://www.mysql.com/"><img align="left" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" height="30"/></a>
+<a href="https://www.postgresql.org/"><img align="left" src="https://img.shields.io/badge/PostgreSQL-4479A1?logo=postgresql&logoColor=white" height="30"/></a>
 <a href="https://www.mongodb.com/"><img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="30" height="30"/></a><br><br>
 
 ### Tools
